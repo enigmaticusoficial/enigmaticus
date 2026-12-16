@@ -28,3 +28,22 @@ a { color: #b3121a; }
 .passos li { margin: 8px 0; }
 nav.outras { margin-top: 30px; padding-top: 14px; border-top: 2px dashed #d4bfa9; font-size: 0.95rem; }
 nav.outras a { margin-right: 14px; }
+
+/* Opção 2 da página de excluir conta (só no site) */
+.excluir-site {
+  margin: 12px 0 6px; padding: 14px; border-radius: 12px;
+  background: #fff; border: 2px solid var(--marrom);
+}
+.ex-status { margin: 0 0 10px; }
+.ex-acoes { display: flex; flex-wrap: wrap; gap: 10px; }
+.ex-acoes button {
+  font: inherit; font-weight: 700; cursor: pointer;
+  padding: 10px 16px; border-radius: 999px;
+  border: 2px solid #111; background: var(--papel); color: var(--texto);
+  box-shadow: 0 3px 0 #111;
+}
+.ex-acoes button:active { transform: translateY(2px); box-shadow: 0 1px 0 #111; }
+.ex-acoes button:disabled { opacity: 0.5; cursor: default; }
+.ex-acoes .ex-perigo { background: var(--vermelho); color: #fff; }
+.ex-acoes .ex-google { background: #fff; }
+.ex-confirma { display: flex; gap: 8px; align-items: flex-start; margin: 0 0 10px; font-size: 0.95rem; }

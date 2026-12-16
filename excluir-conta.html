@@ -14,7 +14,7 @@
   <p>Você pode pedir a exclusão da sua conta e de todos os dados dela a qualquer momento, sem custo.
      Escolha uma das formas abaixo.</p>
 
-  <h2>Opção 1: pelo app (na hora)</h2>
+  <h2>Pelo app (na hora)</h2>
   <ol class="passos">
     <li>Abra o Enigmaticus com o celular conectado à internet.</li>
     <li>Na tela inicial, toque na <b>engrenagem</b> (Configurações).</li>
@@ -22,13 +22,26 @@
     <li>Confirme em <b>Excluir tudo</b>. Pronto: a conta é apagada na hora.</li>
   </ol>
 
-  <h2>Opção 2: sem o app (por e-mail)</h2>
-  <p>Se você já desinstalou o app ou não consegue abri-lo, envie um e-mail para
+  <!-- só no site: dentro do app esta parte não aparece (lá existe o botão em Configurações) -->
+  <section class="so-site">
+  <h2>Sem o app, com a sua conta Google (na hora)</h2>
+  <p>Se a sua conta do jogo está <b>vinculada ao Google</b>, você pode excluí-la por aqui mesmo, sem o app.</p>
+  <ol class="passos">
+    <li>Toque em <b>Entrar com o Google</b> e escolha a conta Google ligada ao jogo.</li>
+    <li>Confira o nome de jogador que aparece e toque em <b>Excluir minha conta</b>.</li>
+  </ol>
+  <div id="excluir-site" class="excluir-site">
+    <p class="ex-status">Carregando…</p>
+    <div class="ex-acoes"></div>
+  </div>
+  </section>
+
+  <h2>Conta de convidado, sem o app (por e-mail)</h2>
+  <p>Se a sua conta é de <b>convidado</b> (não está ligada ao Google) e você já desinstalou o app ou não consegue abri-lo, envie um e-mail para
      <a href="mailto:enigmaticus.app@gmail.com?subject=Excluir%20minha%20conta%20do%20Enigmaticus">enigmaticus.app@gmail.com</a>
      com o assunto <b>“Excluir minha conta do Enigmaticus”</b>, informando:</p>
   <ul>
-    <li>o seu <b>nome de jogador</b> (aparece em “Meu perfil”, por exemplo “Convidado123”); e</li>
-    <li>se a conta estava vinculada ao Google, envie o e-mail <b>a partir desse endereço Google</b>.</li>
+    <li>o seu <b>nome de jogador</b> (aparece em “Meu perfil”, por exemplo “Convidado123”).</li>
   </ul>
   <p>Excluímos a conta em até 15 dias e respondemos confirmando. Podemos pedir alguma informação extra
      para ter certeza de que a conta é sua.</p>
@@ -61,5 +74,6 @@
     <a href="termos.html">Termos de Uso</a>
   </nav>
 </main>
+<script type="module" src="excluir.js"></script>
 </body>
 </html>
